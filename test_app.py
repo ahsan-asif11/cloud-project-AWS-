@@ -12,3 +12,6 @@ def test_health():
     client = app.test_client()
     response = client.get("/health")
     assert response.get_json()["status"] == "ok"
+
+
+

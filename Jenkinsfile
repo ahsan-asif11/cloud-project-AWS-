@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        APP_IP     = 'YOUR_APP_SERVER_IP'
+        APP_IP     = '13.233.45.67'
         APP_SERVER = "ubuntu@${APP_IP}"
         IMAGE      = 'cicd-demo-app'
     }

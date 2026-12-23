@@ -8,7 +8,7 @@ VERSION = "5.0"
 def home():
     return (
         "<h1>CI/CD Pipeline Demo</h1>"
-        "<p> hi i am abcde....asif,punjab.lahore1</p>"
+        "<p> pakistan lahore</p>"
         f"<p>Version {VERSION} - deployed by Jenkins</p>"
     )
 

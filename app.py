@@ -13,6 +13,7 @@ def home():
         f"<p>Version {VERSION} - deployed by Jenkins</p>"
     )
 
+
 @app.route("/health")
 def health():
     return jsonify(status="ok", version=VERSION)

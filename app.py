@@ -41,7 +41,7 @@ footer{margin-top:28px;font-size:13px;color:#7f93b2}
 <body>
 <div class="card">
 <span class="badge">&#9679; LIVE on AWS</span>
-<h1>CI/CD Pipeline Demo</h1>
+<h1>CI/CD Pipeline Demo by Ahsan Asif</h1>
 <p class="sub">This page was built, tested and deployed
 automatically by a Jenkins pipeline.
 Every git push goes live without touching the server.</p>

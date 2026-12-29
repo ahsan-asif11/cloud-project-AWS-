@@ -46,7 +46,7 @@ footer{margin-top:28px;font-size:13px;color:#7f93b2}
 automatically by a Jenkins pipeline.
 Every git push goes live without touching the server.</p>
 <div class="me">
-Hi, I am <b>Ahsan Asif</b>, son of Prof. Asif Iqbal.<br>
+Hi, I am <b>Ahsan</b>, son of Prof. Asif Iqbal.<br>
 From <b>Sabzazar near liyakat chowk, Lahore</b> &mdash; Pakistan!<br>
 University of Lahore &middot; Cloud Computing
 </div>

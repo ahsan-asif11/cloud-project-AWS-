@@ -1,7 +1,7 @@
 from flask import Flask, jsonify, render_template_string
 
 app = Flask(__name__)
-VERSION = "5.0"
+VERSION = "6.0"
 
 PAGE = """<!doctype html>
 <html lang="en">

@@ -47,7 +47,7 @@ automatically by a Jenkins pipeline.
 Every git push goes live without touching the server.</p>
 <div class="me">
 Hi, I am <b>Ahsan Asif</b>, son of Prof. Asif Iqbal.<br>
-From <b>Sabzazar near liyakat chowk, Lahore</b> &mdash; Pakistan army Zindabad!<br>
+From <b>Sabzazar near liyakat chowk, Lahore</b> &mdash; Pakistan!<br>
 University of Lahore &middot; Cloud Computing
 </div>
 <div class="steps">
